@@ -15,5 +15,5 @@ Templates are defined in YAML and can trigger GitHub Actions like creating a rep
 ### [Naftiko Extension for VS Code](VS-Code-usage)
 A Naftiko VS Code extension to help you editing Naftiko files.
 
-### [Naftiko Framework](https://github.com/naftiko/framework)
+### [Naftiko Framework](https://github.com/naftiko/framework/wiki)
 The core Open Source technology to create and run capabilities.
