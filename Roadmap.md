@@ -25,6 +25,7 @@ The goal of this version is to deliver a MVP to enable common AI integration use
 - [ ] ...
 
 ### Backstage templates
+- [ ] Upgrade from MUI to [BUI](https://ui.backstage.io/)
 - [ ] ...
 
 ### Core developer experience
