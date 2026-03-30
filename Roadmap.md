@@ -22,6 +22,7 @@ The goal of this version is to deliver a MVP to enable common AI integration use
 - [ ] ...
 
 ### VS Code extension
+- [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
 - [ ] ...
 
 ### Backstage templates
