@@ -25,6 +25,7 @@ The goal of this version is to deliver a MVP to enable common AI integration use
 - [ ] ...
 
 ### Backstage templates
+- [ ] Upgrade to [Backstage v1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0)
 - [ ] Upgrade from MUI to [BUI](https://ui.backstage.io/)
 - [ ] ...
 
