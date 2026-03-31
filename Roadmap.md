@@ -29,7 +29,7 @@ The goal of this version is to deliver a MVP to enable common AI integration use
 - [ ] Register exposed REST, MCP and SKILLS endpoints of capabilities into Backstage
 
 #### Core developer experience
-- [ ] ...
+- [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
 
 ## Version 1.0 - First Beta - June :blossom:
 
