@@ -3,32 +3,30 @@
 The goal of this version is to deliver a MVP to enable common AI integration use cases and grow our community.
 
 ### Naftiko Framework
-- [ ] Deliver a MVP to enable common AI integration use cases and grow our community.
+- [x] Deliver a MVP to enable common AI integration use cases and grow our community.
 
 ### VS Code extension
-- [ ] Facilitate editing and linting of capability YAML files (JSON Schema and Spectral Rules)
+- [x] Facilitate editing and linting of capability YAML files (JSON Schema and Spectral Rules)
 
 ### Backstage templates
-- [ ] Enable scaffolding of new capabilities (incl. Git repository bootstrapping)
-
-### Core developer experience
-- [ ] ...
+- [x] Enable scaffolding of new capabilities (incl. Git repository bootstrapping)
 
 ## Version 1.0 - Second Alpha - May 11th :deciduous_tree:
 
 The goal of this version is to deliver a MVP to enable common AI integration use cases and grow our community.
 
 ### Naftiko Framework
-- [ ] ...
+- [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
 ### VS Code extension
 - [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
-- [ ] ...
+- [ ] Install an Agent Plugin along the extension with the Naftiko Skills preset
 
 ### Backstage templates
 - [ ] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0)
 - [ ] Upgrade from MUI to [BUI](https://ui.backstage.io/)
-- [ ] ...
+- [ ] Scaffold of a capability from existing API(s)
+- [ ] Register exposed REST, MCP and SKILLS endpoints of capabilities into Backstage
 
 ### Core developer experience
 - [ ] ...
