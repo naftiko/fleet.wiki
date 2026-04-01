@@ -45,7 +45,8 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 
 #### Backstage templates
 - [ ] Document the customization of an existing Backstage instead to add support for Naftiko
-- [ ] Generate initial TechDocs for each capability created via the template
+- [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
+- [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
 
 #### Core developer experience
 - [ ] ...
@@ -61,7 +62,8 @@ The goal of this version is to release our first version ready for production.
 - [ ] ...
 
 #### Backstage templates
-- [ ] ...
+- [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
+- [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
 
 #### Core developer experience
 - [ ] ...
