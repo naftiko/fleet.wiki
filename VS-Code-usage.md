@@ -4,13 +4,12 @@ Easily manage your Naftiko environment: for example, your capabilities files.
 
 ## Getting Started
 
-The Naftiko VS Code extension is not yet available on the market place. But you can easily install it yourself.
+The Naftiko VS Code extension is not yet published in the VS Code marketplace, however you can easily install it manually.
 
 ### Prerequisites
 
-* Use VS Code as your code editor.
-* Access to internet to download the extension.
-* The Naftiko extension depends on the YAML Red Hat extension. So you must have this extension already installed. Don't worry, if that's not the case, its installation will be offered to you automatically.
+* Install [Visual Studio Code](https://code.visualstudio.com/) as your code editor, or a compatible AI IDE like [Cursor](https://cursor.com/), [Windsurf](https://windsurf.com/), [Kiro](https://kiro.dev/) or [Trae](https://www.trae.ai/).
+* The Naftiko extension depends on the [YAML extension by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml). If you don't have it installed yet, it will be suggested to you automatically.
 
 ### Steps
 
