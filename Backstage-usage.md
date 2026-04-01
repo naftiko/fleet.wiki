@@ -57,6 +57,6 @@ We will explain here how to initialize a Naftiko Capability, from the platform e
 
 ### As a platform engineer, I want to provide a Naftiko Capability service component to the developers
 
-Once you are on the backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the backstage example template, and the Naftiko Capability template.
+* Once you are on the backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the backstage example template, and the Naftiko Capability template.
 
-Click on 'Choose' button of the Naftiko Capability template.
+* Click on 'Choose' button of the Naftiko Capability template.
