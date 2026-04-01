@@ -88,3 +88,10 @@ Backstage creates a new service component linked to this new repo, and adds it i
         ▼
 Summary informations are displayed to the platform engineer (link to the new repo...).
 ```
+
+---
+### As a developer, I want to use the Naftiko Capability service component
+
+* You can now see a new service component in the Backstage catalog (for example `register-customer` from the Home page). 
+
+* Click on it and you will access the details of the component. In addition to the wealth of information, you have access to the GitHub link of the repository. So you can pull it and start working from the canvas.
