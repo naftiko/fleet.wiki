@@ -52,6 +52,7 @@ docker compose up
 ## Usage
 
 We will explain here how to initialize a Naftiko Capability, from the platform engineer and the developer point of view.
+
 ---
 ### As a platform engineer, I want to provide a Naftiko Capability service component to the developers
 
