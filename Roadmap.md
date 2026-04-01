@@ -45,6 +45,7 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 
 #### Backstage templates
 - [ ] Document the customization of an existing Backstage instead to add support for Naftiko
+- [ ] Generate initial TechDocs for each capability created via the template
 
 #### Core developer experience
 - [ ] ...
