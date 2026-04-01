@@ -1,4 +1,4 @@
-## Version 1.0 - First Alpha - March 30th, 2026 :seedling:
+## Version 1.0 - First Alpha - April 1st, 2026 :seedling:
 
 The goal of this version is to deliver a MVP to enable common AI integration use cases and grow our community.
 
