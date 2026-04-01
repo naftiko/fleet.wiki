@@ -21,12 +21,13 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 #### VS Code extension & agent plugin
 - [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
 - [ ] Install an Agent Plugin along the extension with the Naftiko Skills preset
+- Verify the compatibility with Cursor, Windsurf and Kiro
 
 #### Backstage plugins & templates
 - [ ] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0)
 - [ ] Upgrade from MUI to [BUI](https://ui.backstage.io/)
-- [ ] Scaffold of a capability from existing API(s)
-- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage
+- [ ] Scaffold of a capability from existing API(s) with proper lineage
+- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
 
 #### Core developer experience
 - [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
@@ -43,7 +44,7 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] ...
 
 #### Backstage templates
-- [ ] ...
+- [ ] Document the customization of an existing Backstage instead to add support for Naftiko
 
 #### Core developer experience
 - [ ] ...
