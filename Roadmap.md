@@ -13,7 +13,7 @@ The goal of this version is to deliver a MVP to enable common AI integration use
 
 ## Version 1.0 - Second Alpha - May 11th :deciduous_tree:
 
-The goal of this version is to deliver a MVP to enable common AI integration use cases and grow our community.
+The goal of this version is to solidify the MVP to enable common AI integration use cases and grow our community.
 
 #### Naftiko Framework
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
@@ -37,7 +37,7 @@ The goal of this version is to deliver a MVP to enable common AI integration use
 The goal of this version is to deliver a stable MVP, including a stable Naftiko Specification.
 
 #### Naftiko Framework
-- [ ] ...
+- [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
 #### VS Code extension
 - [ ] ...
@@ -53,7 +53,7 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 The goal of this version is to release our first version ready for production.
 
 #### Naftiko Framework
-- [ ] ...
+- [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
 #### VS Code extension
 - [ ] ...
