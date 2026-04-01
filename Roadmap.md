@@ -5,11 +5,11 @@ The goal of this version is to deliver a MVP to enable common AI integration use
 #### Naftiko Framework
 - [x] Deliver a MVP to enable common AI integration use cases and grow our community.
 
-#### VS Code extension & agent plugin
+#### VS Code integration
 - [x] Facilitate editing and linting of capability YAML files (JSON Schema and Spectral Rules)
 
-#### Backstage plugins & templates
-- [x] Enable scaffolding of new capabilities (incl. Git repository bootstrapping)
+#### Backstage integration
+- [x] Enable scaffolding of new capabilities (incl. Git repository bootstrapping) via templates
 
 ## Version 1.0 - Second Alpha - May 11th :deciduous_tree:
 
@@ -18,16 +18,20 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 #### Naftiko Framework
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
-#### VS Code extension & agent plugin
+#### VS Code integration
 - [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
 - [ ] Install an Agent Plugin along the extension with the Naftiko Skills preset
 - Verify the compatibility with Cursor, Windsurf and Kiro
 
-#### Backstage plugins & templates
+#### Backstage integration
 - [ ] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0)
 - [ ] Upgrade from MUI to [BUI](https://ui.backstage.io/)
 - [ ] Scaffold of a capability from existing API(s) with proper lineage
 - [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
+
+#### Kubernetes integration
+- [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
+- [ ] Enable the [Argo CD](https://argoproj.github.io/cd/) for continue deployment
 
 #### Core developer experience
 - [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
@@ -40,10 +44,10 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 #### Naftiko Framework
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
-#### VS Code extension
+#### VS Code integration
 - [ ] ...
 
-#### Backstage templates
+#### Backstage integration
 - [ ] Document the customization of an existing Backstage instead to add support for Naftiko
 - [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
 - [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
@@ -58,10 +62,10 @@ The goal of this version is to release our first version ready for production.
 #### Naftiko Framework
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
-#### VS Code extension
+#### VS Code integration
 - [ ] ...
 
-#### Backstage templates
+#### Backstage integration
 - [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
 - [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
 
@@ -75,10 +79,10 @@ The goal of this version is to broaden the platform surface area based on produc
 #### Naftiko Framework
 - [ ] ...
 
-#### VS Code extension
+#### VS Code integration
 - [ ] ...
 
-#### Backstage templates
+#### Backstage integration
 - [ ] ...
 
 #### Core developer experience
