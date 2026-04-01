@@ -59,4 +59,6 @@ We will explain here how to initialize a Naftiko Capability, from the platform e
 
 * Once you are on the backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the backstage example template, and the Naftiko Capability template.
 
-* Click on 'Choose' button of the Naftiko Capability template.
+* Click on 'Choose' button of the Naftiko Capability template. A form will appear and ask you to enter several pieces of information.
+  * The name of your capability. Choose a business name (for example, register-customer).
+  * Do you want to create an empty component or choose which adapter types will be exposed? If you select empty, the developer will have to configure it manually. Otherwise, the various adapters will be pre-populated.
