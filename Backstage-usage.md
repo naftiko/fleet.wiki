@@ -54,7 +54,6 @@ docker compose up
 We will explain here how to initialize a Naftiko Capability, from the platform engineer and the developer point of view.
 
 ---
-
 ### As a platform engineer, I want to provide a Naftiko Capability service component to the developers
 
 * Once you are on the backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the backstage example template, and the Naftiko Capability template.
@@ -67,3 +66,25 @@ We will explain here how to initialize a Naftiko Capability, from the platform e
   * Type your GitHub username
   * Type the name of the repo you want to create to host your service component (for example, register-customer-repo).
 
+* At last click on 'Review' button. A summary of the entered parameters will be displayed. You can then finalize by clicking on the 'Create' button.
+
+---
+### Backstage will do the work
+
+Once the platform engineer clicks on the 'Create' button, a screen displays the various actions performed by backstage. For each step, if an error occurs, it will be displayed; otherwise, the step turns green.
+
+```
+The platform engineer clicks on Create
+        │
+        ▼
+Backstage pulls the skeletons files and completes them with the entered variables.
+        │
+        ▼
+Backstage pushes the results files to a new GitHub repo
+        │
+        ▼
+Backstage creates a new service component linked to this new repo, and adds it in its catalog
+        │
+        ▼
+Summary informations are displayed to the platform engineer (link to the new repo...).
+```
