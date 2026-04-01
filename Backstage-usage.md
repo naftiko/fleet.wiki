@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+- An up-to-date [Docker Desktop](https://www.docker.com/products/docker-desktop/) running
 - A GitHub Token with `repo` permission → https://github.com/settings/tokens
 
 ## Steps
