@@ -5,7 +5,7 @@
 - An up-to-date [Docker Desktop](https://www.docker.com/products/docker-desktop/) running
 - A GitHub Token with `repo` permission → https://github.com/settings/tokens
 
-## Steps
+## Installation
 
 ### 1. Create a `docker-compose.yml` file
 
@@ -41,22 +41,21 @@ volumes:
 
 > **💡 Make sure your GitHub Token has the `repo` permission.**
 
-### 2. Start Backstage
+### 2. Launch Backstage
 
 ```bash
 docker compose up
 ```
-
-### 3. Open http://localhost:7007
+Open your browser at http://localhost:7007
 
 ## Usage
 
-We will explain here how to initialize a Naftiko Capability, from the platform engineer and the developer point of view.
+Let's see now how to initialize a Naftiko Capability, both from a platform engineer and a developer point of view.
 
 ---
-### As a platform engineer, I want to provide a Naftiko Capability service component to the developers
+### 1. As a platform engineer, I want to provide a Naftiko Capability service component to my developers
 
-* Once you are on the backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the backstage example template, and the Naftiko Capability template.
+* Once you are on the Backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the Backstage example template for Node.js, and the Naftiko Capability template.
 
 * Click on 'Choose' button of the Naftiko Capability template. A form will appear and ask you to enter several pieces of information.
   * The name of your capability. Choose a business name (for example, register-customer).
