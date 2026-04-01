@@ -41,6 +41,7 @@ volumes:
 
 > **💡 Make sure your GitHub Token has the `repo` permission.**
 
+---
 ### 2. Launch Backstage
 
 ```bash
@@ -50,6 +51,7 @@ Open your browser at http://localhost:7007
 
 <img src="https://naftiko.github.io/docs/images/technology/backstage/create-templates.png" width="600">
 
+---
 ### 3. Create a new Naftiko Capability
 
 * Once you are on the Backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the Backstage example template for Node.js, and the Naftiko Capability template.
@@ -92,6 +94,8 @@ Backstage creates a new service component linked to this new repo, and adds it i
         ▼
 Summary informations are displayed (link to the new repo...).
 ```
+
+<img src="https://naftiko.github.io/docs/images/technology/backstage/naftiko-template-step-5.png" width="600">
 
 ---
 ### 5. Further editing the Naftiko Capability
