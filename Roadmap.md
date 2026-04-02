@@ -68,7 +68,10 @@ The goal of this version is to release our first version ready for production.
 
 #### Backstage integration
 - [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
+  - Premium feature candidate in Standard Edition
 - [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
+  - Integration with OpenCost ecosystem
+  - Premium feature in Standard Edition
 
 #### Core developer experience
 - [ ] ...
