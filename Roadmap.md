@@ -71,7 +71,7 @@ The goal of this version is to release our first version ready for production.
   - Premium feature candidate in Standard Edition
 - [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
   - Integration with OpenCost ecosystem
-  - Premium feature in Standard Edition
+  - Premium feature candidate in Standard Edition
 
 #### Core developer experience
 - [ ] ...
