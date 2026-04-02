@@ -27,6 +27,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0) and [BUI](https://ui.backstage.io/)
 - [ ] Scaffold of a capability from existing API(s) with proper lineage
 - [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
+- [ ] Document the customization of an existing Backstage instead to add support for Naftiko
 
 #### Kubernetes integration
 - [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
@@ -48,9 +49,18 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] ...
 
 #### Backstage integration
-- [ ] Document the customization of an existing Backstage instead to add support for Naftiko
 - [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
+  - Free feature candidate in Community Edition
 - [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
+  - Free feature candidate in Community Edition
+- [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
+  - Premium feature candidate in Standard Edition
+- [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
+  - Integration with OpenCost ecosystem
+  - Premium feature candidate in Standard Edition
+
+#### Kubernetes integration
+- [ ] ...
 
 #### Core developer experience
 - [ ] ...
@@ -60,24 +70,23 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 The goal of this version is to release our first version ready for production.
 
 #### Naftiko Framework
-- [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
+- [ ] Stabilization and documentation
 
 #### VS Code integration
-- [ ] ...
+- [ ] Stabilization and documentation
 
 #### Backstage integration
-- [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
-  - Premium feature candidate in Standard Edition
-- [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
-  - Integration with OpenCost ecosystem
-  - Premium feature candidate in Standard Edition
+- [ ] Stabilization and documentation
+
+#### Kubernetes integration
+- [ ] Stabilization and documentation
 
 #### Core developer experience
-- [ ] ...
+- [ ] Stabilization and documentation
 
 ## Version 1.1 - December :snowflake:
 
-The goal of this version is to broaden the platform surface area based on production learnings.
+The goal of this version is to broaden and deeper the platform surface area based on design partners feedback and community learnings.
 
 #### Naftiko Framework
 - [ ] ...
@@ -86,6 +95,9 @@ The goal of this version is to broaden the platform surface area based on produc
 - [ ] ...
 
 #### Backstage integration
+- [ ] ...
+
+#### Kubernetes integration
 - [ ] ...
 
 #### Core developer experience
