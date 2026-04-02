@@ -21,7 +21,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 #### VS Code integration
 - [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
 - [ ] Install an Agent Plugin along the extension with the Naftiko Skills preset
-- Verify the compatibility with Cursor, Windsurf and Kiro
+- [ ] Verify the compatibility with Cursor, Windsurf and Kiro
 
 #### Backstage integration
 - [ ] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0)
