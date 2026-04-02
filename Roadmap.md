@@ -20,7 +20,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 
 #### VS Code integration
 - [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
-- [ ] Install an Agent Plugin along the extension with the Naftiko Skills preset
+- [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 - [ ] Verify the compatibility with Cursor, Windsurf and Kiro
 
 #### Backstage integration
