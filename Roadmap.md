@@ -63,7 +63,7 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] ...
 
 #### Core developer experience
-- [ ] ...
+- [ ] Publish reference bridge capabilities (RSS/Atom XML feeds, XML/SOAP, CSV, etc.)
 
 ## Version 1.0 - General Availability - September :apple:
 
