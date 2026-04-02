@@ -24,8 +24,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] Verify the compatibility with Cursor, Windsurf and Kiro
 
 #### Backstage integration
-- [ ] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0)
-- [ ] Upgrade from MUI to [BUI](https://ui.backstage.io/)
+- [ ] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0) and [BUI](https://ui.backstage.io/)
 - [ ] Scaffold of a capability from existing API(s) with proper lineage
 - [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
 
