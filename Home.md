@@ -22,8 +22,8 @@ Free Naftiko operator for CNCF's Kubernetes to help with the operations of Nafti
 
 Here are additional documents to learn more:
 
-- :mega: [Releases](https://github.com/naftiko/framework/wiki/Releases)
-- :telescope: [Roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
+- :mega: [Releases](https://github.com/naftiko/fleet/releases)
+- :telescope: [Roadmap](https://github.com/naftiko/fleet/wiki/Roadmap)
 
 Please join the community of users and contributors in [this GitHub Discussion forum!](https://github.com/orgs/naftiko/discussions).
 
