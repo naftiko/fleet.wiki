@@ -35,7 +35,7 @@ Messages are displayed inline inside the VS Code file editor, and also in the "P
 
 ![Validation display](https://raw.githubusercontent.com/naftiko/docs/refs/heads/main/images/technology/vscode-extension/screenshot-validation-display.png)
 
-> If you still wish to manually force validation on a particular file: open that file in VS Code and then execute the "Validate Capability File" palette command.
+Note that you can manually force validation on a particular file: open that file then execute the "Validate Capability File" palette command.
 
 ## Extension Settings
 
