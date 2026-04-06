@@ -24,12 +24,14 @@ Once you're in your VS Code editor, click on the extension icon (in the left bar
 
 ## Features
 
-Nothing special to do. You will benefit from the extension's features with the only condition of your files end with the extension .naftiko.yaml or .naftiko.yml.
+To take advantage of the extension, you just need to name your YAML files using the ".naftiko.yaml" or ".naftiko.yml" extension.
 
-* Live validation of your Naftiko files structure.
-* Live validation of the Naftiko rules for your files. Caution: due to performance optimization, when editing or changing file in VS Code, the validation is waiting for 3s before refreshing.
+* Structure validation based on [the JSON Schema/Structure](https://github.com/naftiko/framework/wiki/Specification-%E2%80%90-Schema) of the Naftiko Specification.
+* Rules validation based on [the Spectral Rules](https://github.com/naftiko/framework/wiki/Specification-%E2%80%90-Rules) of the Naftiko Specification.
 
-Messages are displayed inline inside the VS Code file editor, and also in the `PROBLEMS` bottom window.
+To optimize the IDE performance, when editing Naftiko files, there is a 3 seconds delay for validation.
+
+Messages are displayed inline inside the VS Code file editor, and also in the "PROBLEMS" view.
 
 ![Validation display](https://raw.githubusercontent.com/naftiko/docs/refs/heads/main/images/technology/vscode-extension/screenshot-validation-display.png)
 
@@ -41,9 +43,9 @@ No specific settings needed.
 
 ## Release Notes
 
-Naftiko VS Code extension versions are aligned with those of Naftiko Framework.
+Naftiko Extension for VS Code are aligned with those of the open source Naftiko Framework.
 
-### 1.0.0-alpha1
+### 1.0.0 Alpha 1
 
 Alpha version
 
