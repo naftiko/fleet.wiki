@@ -19,3 +19,12 @@ Free Naftiko templates for CNCF's Backstage to help with the scaffolding and cat
 
 ### Naftiko Operator for Kubernetes [coming soon]
 Free Naftiko operator for CNCF's Kubernetes to help with the operations of Naftiko capabilities.
+
+Here are additional documents to learn more:
+
+- :mega: [Releases](https://github.com/naftiko/framework/wiki/Releases)
+- :telescope: [Roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
+
+Please join the community of users and contributors in [this GitHub Discussion forum!](https://github.com/orgs/naftiko/discussions).
+
+<img src="https://naftiko.github.io/docs/images/navi/navi_hello.svg" width="50">
