@@ -1,10 +1,10 @@
-# Naftiko VS Code extension
+# Spec-Driven Integration based on Capabilities
 
-Easily manage your Naftiko environment: for example, your capabilities files.
+Help with editing and linting of Naftiko capabilities to enable AI integration and API reusability based on the first spec-driven integration solution, the open source [Naftiko Framework](https://github.com/naftiko/framework).
 
 ## Getting Started
 
-The Naftiko VS Code extension is not yet published in the VS Code marketplace, however you can easily install it manually.
+The Naftiko extension for VS Code is not yet published in the VS Code marketplace, however you can easily install it manually.
 
 ### Prerequisites
 
