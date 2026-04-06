@@ -6,14 +6,16 @@ Welcome to Naftiko Fleet, the leading product for [Spec-Driven Integration](http
 
 The Community Edition is provided as freeware, with upcoming Standard and Enterprise editions that will add premium features suitable for advanced projects and larger organizations.
 
-## Features
+## Includes
 
-### [Naftiko Framework](https://github.com/naftiko/framework/wiki)
-The core Open Source technology to create and run capabilities.
+### [Naftiko Framework](https://github.com/naftiko/framework/)
+Open Source project (Apache 2.0) to create and run Naftiko capabilities using spec-driven integration.
  
-### [Naftiko Extension for VS Code](https://github.com/naftiko/fleet/wiki/VS-Code-usage)
-A Naftiko VS Code extension to help you editing Naftiko files.
- 
-### [Naftiko Templates for Backstage](https://github.com/naftiko/fleet/wiki/Backstage-usage)
-Backstage integrated template via Docker : Allows teams to create new projects, services or resources from pre-defined templates — with one click. 
-Templates are defined in YAML and can trigger GitHub Actions like creating a repo, pushing boilerplate code, or registering the new component in the catalog automatically.
+### [Naftiko Extension for VS Code](https://github.com/naftiko/fleet/wiki/Naftiko-Extension-for-VS-Code)
+Free Naftiko extension for Visual Studio Code to help with the editing and linting of Naftiko capabilities.
+
+### [Naftiko Templates for Backstage](https://github.com/naftiko/fleet/wiki/Naftiko-Templates-for-Backstage)
+Free Naftiko templates for CNCF's Backstage to help with the scaffolding and cataloguing of Naftiko capabilities.
+
+### Naftiko Operator for Kubernetes [coming soon]
+Free Naftiko operator for CNCF's Kubernetes to help with the operations of Naftiko capabilities.
