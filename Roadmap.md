@@ -50,7 +50,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
 - [ ] Host Naftiko Shipyard’s capability, distributing related agent skills
 
-## Version 1.0 - First Beta - June :blossom:
+## Version 1.0 - First Beta - End of June :blossom:
 
 The goal of this version is to deliver a stable MVP, including a stable Naftiko Specification.
 
