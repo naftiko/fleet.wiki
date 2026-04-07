@@ -11,7 +11,7 @@ The goal of this version is to deliver a MVP to enable common AI integration use
 #### Backstage integration
 - [x] Enable scaffolding of new capabilities (incl. Git repository bootstrapping) via templates
 
-## Version 1.0 - Second Alpha - May 11th :deciduous_tree:
+## Version 1.0 - Second Alpha - End of April :deciduous_tree:
 
 The goal of this version is to solidify the MVP to enable common AI integration use cases and grow our community.
 
@@ -22,20 +22,31 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
 - [ ] Increase the amount of inline guidance while editing the YAML
 - [ ] Verify the compatibility with Cursor, Windsurf and Kiro
-- [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 
 #### Backstage integration
-- [ ] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0) and [BUI](https://ui.backstage.io/)
-- [ ] Scaffold of a capability from existing API(s) with proper lineage
-- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
+- [x] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0) and [BUI](https://ui.backstage.io/)
 - [ ] Document the customization of an existing Backstage instead to add support for Naftiko
 
 #### Kubernetes integration
 - [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
+
+## Version 1.0 - Third Alpha - End of May :deciduous_tree:
+
+#### Naftiko Framework
+- [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
+
+#### VS Code integration
+- [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
+
+#### Backstage integration
+- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
+- [ ] Scaffold of a capability from existing API(s) with proper lineage
+
+#### Kubernetes integration
+- [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
 - [ ] Enable the [Argo CD](https://argoproj.github.io/cd/) for continue deployment
 
 #### Core developer experience
-- [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
 - [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
 - [ ] Host Naftiko Shipyard’s capability, distributing related agent skills
 
