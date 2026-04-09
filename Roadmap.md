@@ -22,13 +22,17 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
 - [ ] Increase the amount of inline guidance while editing the YAML
 - [ ] Verify the compatibility with Cursor, Windsurf and Kiro
+- [ ] Publish into VS Code Marketplace
 
 #### Backstage integration
 - [x] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0) and [BUI](https://ui.backstage.io/)
+- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
+- [ ] Scaffold of a capability from existing API(s) with proper lineage
 - [ ] Document the customization of an existing Backstage instead to add support for Naftiko
 
 #### Kubernetes integration
-- [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
+- [ ] Enable [Prometheus](https://prometheus.io/) for monitoring
+- [ ] Enable [Argo CD](https://argoproj.github.io/cd/) for continue deployment
 
 ## Version 1.0 - Third Alpha - End of May :deciduous_tree:
 
@@ -39,12 +43,11 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 
 #### Backstage integration
-- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
-- [ ] Scaffold of a capability from existing API(s) with proper lineage
+- [ ] ...
 
 #### Kubernetes integration
 - [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
-- [ ] Enable the [Argo CD](https://argoproj.github.io/cd/) for continue deployment
+- [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
 
 #### Core developer experience
 - [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
