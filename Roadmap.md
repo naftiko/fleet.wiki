@@ -1,16 +1,3 @@
-## Version 1.0 - First Alpha - April 1st, 2026 :seedling:
-
-The goal of this version is to deliver a MVP to enable common AI integration use cases and grow our community.
-
-#### Naftiko Framework
-- [x] Deliver a MVP to enable common AI integration use cases and grow our community.
-
-#### VS Code integration
-- [x] Facilitate editing and linting of capability YAML files (JSON Schema and Spectral Rules)
-
-#### Backstage integration
-- [x] Enable scaffolding of new capabilities (incl. Git repository bootstrapping) via templates
-
 ## Version 1.0 - Second Alpha - End of April :deciduous_tree:
 
 The goal of this version is to solidify the MVP to enable common AI integration use cases and grow our community.
