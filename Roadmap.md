@@ -28,6 +28,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [x] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0) and [BUI](https://ui.backstage.io/)
 - [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
 - [ ] Scaffold of a capability from existing API(s) with proper lineage
+- [ ] Reuse the Shipyard example in the scaffolding templates (optional)
 - [ ] Document the customization of an existing Backstage instead to add support for Naftiko
 
 #### Kubernetes integration
