@@ -32,7 +32,10 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 
 #### Backstage integration
-- [ ] ...
+- [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
+  - Free feature candidate in Community Edition
+- [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
+  - Free feature candidate in Community Edition
 
 #### Kubernetes integration
 - [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
@@ -53,10 +56,6 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] ...
 
 #### Backstage integration
-- [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
-  - Free feature candidate in Community Edition
-- [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
-  - Free feature candidate in Community Edition
 - [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
   - Premium feature candidate in Standard Edition
 - [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
