@@ -19,6 +19,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] Document the customization of an existing Backstage instead to add support for Naftiko
 
 #### Kubernetes integration
+- [ ] Provide a demo environment based on [Kind](https://docs.docker.com/desktop/use-desktop/kubernetes/) (Kubernetes in Docker)
 - [ ] Enable OpenTelemetry for integration with [Prometheus](https://prometheus.io/) or Datadog Collector
 - [ ] Enable [Argo CD](https://argoproj.github.io/cd/) for continuous deployment from Git
 
