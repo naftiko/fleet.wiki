@@ -8,7 +8,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 #### VS Code integration
 - [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
 - [ ] Increase the amount of inline guidance while editing the YAML
-- [ ] Verify the compatibility with Cursor, Windsurf and Kiro
+- [ ] Verify the compatibility with Cursor, Windsurf, Antigravity and Kiro
 - [ ] Publish into VS Code Marketplace
 
 #### Backstage integration
