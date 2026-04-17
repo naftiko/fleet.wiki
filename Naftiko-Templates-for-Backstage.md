@@ -1,12 +1,16 @@
 # Getting Started
 
-## Prerequisites
+The Naftiko Template for Backstage is a demo template for the moment. You can play with it, either independently with Docker, or by integrating it into your own backstage application.
+
+
+## Installation for Docker usage
+
+### Prerequisites
 
 - An up-to-date [Docker Desktop](https://www.docker.com/products/docker-desktop/) running
 - A GitHub Token with `repo` permission → https://github.com/settings/tokens
 
-## Installation
-
+---
 ### 1. Create a `docker-compose.yml` file
 
 Copy the content below into a new file named `docker-compose.yml` on your machine:
@@ -51,8 +55,80 @@ Open your browser at http://localhost:7007
 
 <img src="https://naftiko.github.io/docs/images/technology/backstage/create-templates.png" width="600">
 
+
+## Installation in your own backstage application
+
+### 1. Import the template configuration file in your Backstage catalog
+
+In your `app-config.yaml` :
+
+```yaml
+catalog:
+  locations:
+    - type: url
+      target: https://github.com/naftiko/fleet/blob/main/backstage/templates/capability.yml
+      rules:
+        - allow: [Template]
+```
 ---
-### 3. Create a new Naftiko Capability
+### 2. Configure GitHub integration
+
+If not yet done, in your `app-config.yaml` :
+
+```yaml
+integrations:
+  github:
+    - host: github.com
+      token: ${GITHUB_TOKEN}
+
+scaffolder:
+  defaultAuthor:
+    name: Backstage Scaffolder
+    email: scaffolder@example.com
+  defaultCommitMessage: "feat: initial scaffold from Backstage"
+```
+
+> ⚠️ Be sure to have a GitHub Private Access Token set as env variable GITHUB_TOKEN. This PAT must have right to read/write on your repo.
+
+---
+### 3. Backstage component persistence
+
+If you didn't modify it, by default the Backstage application is configure with an in-memory database
+
+In `app-config.yaml` :
+
+```yaml
+backend:
+  database:
+    client: better-sqlite3
+    connection: ':memory:'
+```
+
+In this case, after adding a component with the Naftiko custom Backstage template, when re-starting the backstage application, the component won't be in the catalog anymore.
+
+If you want to persist it, modify the configuration in your `app-config.yaml`, or `app-config.local.yaml` (for local tests only)
+
+```yaml
+backend:
+  database:
+    client: better-sqlite3
+    connection:
+      directory: ./db-data
+```
+
+This will create a `packages/backend/db-data` folder where data will be persisted between application restarts. Don't forget to add it to your .gitignore file.
+
+---
+### 4. (re)Launch your Backstage application
+
+```bash
+yarn start
+```
+
+
+## Using the Naftiko custom template
+
+### 1. Create a new Naftiko Capability
 
 * Once you are on the Backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the Backstage example template for Node.js, and the Naftiko Capability template.
 
@@ -75,7 +151,7 @@ Open your browser at http://localhost:7007
 <img src="https://naftiko.github.io/docs/images/technology/backstage/naftiko-template-step-4.png" width="600">
 
 ---
-### 4. Scaffold the GitHub repository
+### 2. Scaffold the GitHub repository
 
 Once you click on the 'Create' button, a screen displays the various actions performed by Backstage. For each step, if an error occurs, it will be displayed; otherwise, the step turns green.
 
@@ -98,7 +174,7 @@ Summary informations are displayed (link to the new repo...).
 <img src="https://naftiko.github.io/docs/images/technology/backstage/naftiko-template-step-5.png" width="600">
 
 ---
-### 5. Further editing the Naftiko Capability
+### 3. Further editing the Naftiko Capability
 
 * You can now see a new service component in the Backstage catalog (for example `register-customer` from the Home page). 
 
