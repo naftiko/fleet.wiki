@@ -1,9 +1,10 @@
 # Getting Started
 
-The Naftiko Template for Backstage is a demo template for the moment. You can play with it, either independently with Docker, or by integrating it into your own backstage application.
+The Naftiko Template for Backstage facilitates the scaffolding on new Naftiko capabilities. You can install it in two ways:
+* For demo purpose with the provided Docker image,
+* For actual usage by integrating it into your existing Backstage portal.
 
-
-## Installation for Docker usage
+## A. Installation of Docker image
 
 ### Prerequisites
 
@@ -56,7 +57,7 @@ Open your browser at http://localhost:7007
 <img src="https://naftiko.github.io/docs/images/technology/backstage/create-templates.png" width="600">
 
 
-## Installation in your own backstage application
+## B. Installation in your own Backstage portal
 
 ### 1. Import the template configuration file in your Backstage catalog
 
