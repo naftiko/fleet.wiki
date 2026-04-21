@@ -29,6 +29,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
 #### VS Code integration
+- [ ] Enhance onboarding with better content, embedded videos
 - [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 
 #### Backstage integration
