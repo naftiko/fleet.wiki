@@ -54,7 +54,7 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
 #### VS Code integration
-- [ ] ...
+- [ ] Populate Outline view to help with navigation in Naftiko YAML files
 
 #### Backstage integration
 - [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
