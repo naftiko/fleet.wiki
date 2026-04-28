@@ -13,10 +13,10 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 
 #### Backstage integration
 - [ ] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0) and [BUI](https://ui.backstage.io/)
-- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities into Backstage with proper lineage
 - [ ] Scaffold of a capability from existing API(s) with proper lineage
 - [ ] Reuse the Shipyard example in the scaffolding templates (option to use a blank capability)
 - [ ] Document the customization of an existing Backstage instead to add support for Naftiko
+- [ ] Register consumed HTTP endpoints of capabilities into Backstage with proper lineage
 
 #### Kubernetes integration
 - [ ] Enable OpenTelemetry for integration with [Prometheus](https://prometheus.io/) or Datadog
@@ -33,6 +33,7 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 - [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 
 #### Backstage integration
+- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities with proper lineage and enable ongoing sync
 - [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
   - Free feature candidate in Community Edition
 - [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
