@@ -39,10 +39,10 @@ The goal of this version is to solidify the MVP to enable common AI integration 
   - Free feature candidate in Community Edition
 
 #### Kubernetes integration
-- [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
 - [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
 
 #### Core developer experience
+- [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
 - [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
 - [ ] Host Naftiko Shipyard’s capability, distributing related agent skills
 
