@@ -40,6 +40,8 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 
 #### Kubernetes integration
 - [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
+  - [ ] Ensure proper Open Telemetry is emitted
+  - [ ] Compile natively for GraalVM
 
 #### Core developer experience
 - [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
