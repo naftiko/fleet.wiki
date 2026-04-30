@@ -16,7 +16,7 @@ The Naftiko extension for VS Code is not yet published in the VS Code marketplac
 * 1. Download the extension
 
 The Naftiko VS Code extension file is a `vsix` file you can download here:\
-https://github.com/naftiko/fleet/releases/download/v1.0.0-alpha1/naftiko-vscode-1.0.0-alpha1.vsix
+https://github.com/naftiko/fleet/releases/download/v1.0.0-alpha2/naftiko-vscode-1.0.0-alpha3.vsix
 
 * 2. Install the extension
 
@@ -44,6 +44,8 @@ No specific settings needed.
 ## Release Notes
 
 The Naftiko Extension for VS Code is provided as part of the free Naftiko Fleet product, along with the open source Naftiko Framework.
+
+### 1.0.0 Alpha 2 (2026-04-30)
 
 ### 1.0.0 Alpha 1 (2026-04-03)
 * [Release notes](https://github.com/naftiko/fleet/releases/tag/v1.0.0-alpha1)
