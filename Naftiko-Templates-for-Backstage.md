@@ -59,9 +59,59 @@ Open your browser at http://localhost:7007
 
 ## B. Installation in your own Backstage portal
 
-### 1. Import the template configuration file in your Backstage catalog
+This part explains how to integrate the Naftiko Capability template into an existing Backstage application.
 
-In your `app-config.yaml` :
+### 1. Prerequisites
+
+The template uses a custom scaffolder action that relies on the **Naftiko CLI**. It must be installed on the machine running your Backstage backend.
+
+Follow the installation instructions for your platform:
+[Naftiko CLI Installation](https://github.com/naftiko/framework/wiki/Installation#cli-tool)
+
+Verify the installation by running:
+
+```bash
+naftiko --help
+```
+
+### 2. Install the custom scaffolder module
+
+The template depends on a custom scaffolder backend module published to GitHub Packages.
+
+#### Configure the GitHub Packages registry
+
+Add the following to the `.yarnrc.yml` file at the root of your Backstage application:
+
+```yaml
+npmScopes:
+  naftiko:
+    npmRegistryServer: "https://npm.pkg.github.com"
+    npmAuthToken: "${GITHUB_TOKEN}"
+```
+
+Set the `GITHUB_TOKEN` environment variable to a GitHub personal access token with `read:packages` scope. This is required because GitHub Packages does not support anonymous access, even for public packages.
+
+#### Install the package
+
+Be sure to be at the root of your backstage application.
+
+```bash
+yarn add @naftiko/plugin-scaffolder-backend-module-naftiko@1.0.0-alpha2
+```
+
+#### Register the module
+
+In your Backstage backend entry point (typically `packages/backend/src/index.ts`), add:
+
+```ts
+backend.add(import('@naftiko/plugin-scaffolder-backend-module-naftiko'));
+```
+
+#### Import the template configuration file in your Backstage catalog
+
+The template definition is hosted in the public repository [naftiko/fleet](https://github.com/naftiko/fleet).
+
+Add the following to your `app-config.yaml` under `catalog.locations`:
 
 ```yaml
 catalog:
@@ -72,7 +122,7 @@ catalog:
         - allow: [Template]
 ```
 ---
-### 2. Configure GitHub integration
+### 3. Configure GitHub integration
 
 If not yet done, in your `app-config.yaml` :
 
@@ -92,7 +142,7 @@ scaffolder:
 > ⚠️ Be sure to have a GitHub Private Access Token set as env variable GITHUB_TOKEN. This PAT must have right to read/write on your repo.
 
 ---
-### 3. Backstage component persistence
+### 4. Backstage component persistence
 
 If you didn't modify it, by default the Backstage application is configure with an in-memory database
 
@@ -120,7 +170,7 @@ backend:
 This will create a `packages/backend/db-data` folder where data will be persisted between application restarts. Don't forget to add it to your .gitignore file.
 
 ---
-### 4. (re)Launch your Backstage application
+### 5. (re)Launch your Backstage application
 
 ```bash
 yarn start
