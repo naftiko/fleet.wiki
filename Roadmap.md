@@ -29,7 +29,6 @@ The goal of this version is to solidify the MVP to enable common AI integration 
 
 #### VS Code integration
 - [ ] Enhance onboarding with better content, embedded videos
-- [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 
 #### Backstage integration
 - [ ] Register exposed REST, MCP and SKILL endpoints of capabilities with proper lineage and enable ongoing sync
@@ -57,6 +56,7 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 
 #### VS Code integration
 - [ ] Populate Outline view to help with navigation in Naftiko YAML files
+- [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 
 #### Backstage integration
 - [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
