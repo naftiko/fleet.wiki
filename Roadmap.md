@@ -1,33 +1,11 @@
-## Version 1.0 - Second Alpha - End of April :deciduous_tree:
-
-The goal of this version is to solidify the MVP to enable common AI integration use cases and grow our community.
-
-#### Naftiko Framework
-- [x] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
-
-#### VS Code integration
-- [ ] Enable setting Capability JSON Schema in the header of the capability YAML files
-- [ ] Increase the amount of inline guidance while editing the YAML
-- [ ] Verify the compatibility with Cursor, Windsurf, Antigravity and Kiro
-- [ ] Publish into VS Code Marketplace
-
-#### Backstage integration
-- [x] Upgrade to [Backstage 1.49.0](https://github.com/backstage/backstage/releases/tag/v1.49.0) and [BUI](https://ui.backstage.io/)
-- [x] Scaffold of a capability from existing API(s) with proper lineage
-- [x] Reuse the Shipyard example in the scaffolding templates (option to use a blank capability)
-- [ ] Document the customization of an existing Backstage instead to add support for Naftiko
-
-#### Kubernetes integration
-- [x] Enable OpenTelemetry for integration with [Prometheus](https://prometheus.io/) or Datadog
-- [x] Enable [Argo CD](https://argoproj.github.io/cd/) for continuous deployment from Git
-- [ ] Package a demo environment based on [Kind](https://docs.docker.com/desktop/use-desktop/kubernetes/) (Kubernetes in Docker)
-
 ## Version 1.0 - Third Alpha - End of May :deciduous_tree:
 
 #### Naftiko Framework
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
 #### VS Code integration
+- [ ] Verify the compatibility with Cursor, Windsurf, Antigravity and Kiro
+- [ ] Publish into VS Code Marketplace
 - [ ] Enhance onboarding with better content, embedded videos
 
 #### Backstage integration
