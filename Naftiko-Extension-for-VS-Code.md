@@ -8,7 +8,7 @@ The Naftiko extension for VS Code is not yet published in the VS Code marketplac
 
 ### Prerequisites
 
-* Install [Visual Studio Code](https://code.visualstudio.com/) as your code editor, or a compatible AI IDE like [Cursor](https://cursor.com/), [Windsurf](https://windsurf.com/), [Kiro](https://kiro.dev/) or [Antigravity](https://antigravity.google/).
+* Install [Visual Studio Code](https://code.visualstudio.com/) as your code editor, or a compatible AI IDE like [Cursor](https://cursor.com/), [Windsurf](https://windsurf.com/), [Kiro](https://kiro.dev/), [Antigravity](https://antigravity.google/) or [Trae](https://www.trae.ai/).
 * The Naftiko extension depends on the [YAML extension by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml). If you don't have it installed yet, it will be suggested to you automatically.
 
 ### Steps
