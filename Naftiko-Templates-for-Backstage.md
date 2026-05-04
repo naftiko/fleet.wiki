@@ -199,11 +199,11 @@ yarn start
   * Type your GitHub username
   * Type the name of the repo you want to create to host your service component (for example, register-customer-repo).
 
-<img src="https://naftiko.github.io/docs/images/technology/backstage/naftiko-template-step-4.png" width="600">
+<img src="https://naftiko.github.io/docs/images/technology/backstage/catamaran-naftiko-template-step-4.png" width="600">
 
 * At last click on 'Review' button. A summary of the entered parameters will be displayed. You can then finalize by clicking on the 'Create' button.
 
-<img src="https://naftiko.github.io/docs/images/technology/backstage/naftiko-template-step-5.png" width="600">
+<img src="https://naftiko.github.io/docs/images/technology/backstage/catamaran-naftiko-template-step-5.png" width="600">
 
 ---
 ### 2. Scaffold the GitHub repository
@@ -229,7 +229,7 @@ Backstage creates a new service component linked to this new repo and APIs, and 
 Summary informations are displayed (link to the new repo...).
 ```
 
-<img src="https://naftiko.github.io/docs/images/technology/backstage/naftiko-template-step-6.png" width="600">
+<img src="https://naftiko.github.io/docs/images/technology/backstage/catamaran-naftiko-template-step-6.png" width="600">
 
 ---
 ### 3. Further editing the Naftiko Capability
