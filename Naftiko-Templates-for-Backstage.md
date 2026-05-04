@@ -183,7 +183,7 @@ yarn start
 
 * Once you are on the Backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the Backstage example template for Node.js, and the Naftiko Capability template.
 
-<img src="https://naftiko.github.io/docs/images/technology/backstage/naftiko-template-step-1.png" width="600">
+<img src="https://naftiko.github.io/docs/images/technology/backstage/catamaran-naftiko-template-step-1.png" width="600">
 
 * Click on 'Choose' button of the Naftiko Capability template. A form will appear and ask you to enter several pieces of information.
   * The name of your capability. Choose a business name (for example, register-customer).
