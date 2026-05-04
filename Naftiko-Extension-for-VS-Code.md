@@ -27,9 +27,9 @@ Once you're in your VS Code editor, click on the extension icon (in the left bar
 To take advantage of this extension, your files must be recognized. There are two solutions for this:
 * Simply name your YAML files using the extension ".naftiko.yaml" or ".naftiko.yml".
 * Or use the modeline recognition by adding this specific comment on top of your file.
-```yaml
-# @naftiko
-```
+    ```yaml
+    # @naftiko
+    ```
 
 Your files will then be supported by the extension:
 * Structure validation based on [the JSON Schema/Structure](https://github.com/naftiko/framework/wiki/Specification-%E2%80%90-Schema) of the Naftiko Specification.
