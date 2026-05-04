@@ -4,7 +4,6 @@
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
 #### VS Code integration
-- [ ] Verify the compatibility with Cursor, Windsurf, Antigravity and Kiro
 - [ ] Publish into VS Code Marketplace
 - [ ] Enhance onboarding with better content, embedded videos
 
