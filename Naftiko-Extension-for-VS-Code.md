@@ -46,6 +46,7 @@ No specific settings needed.
 The Naftiko Extension for VS Code is provided as part of the free Naftiko Fleet product, along with the open source Naftiko Framework.
 
 ### 1.0.0 Alpha 2 (2026-04-30)
+* [Release notes](https://github.com/naftiko/fleet/releases/tag/v1.0.0-alpha2)
 
 ### 1.0.0 Alpha 1 (2026-04-03)
 * [Release notes](https://github.com/naftiko/fleet/releases/tag/v1.0.0-alpha1)
