@@ -41,6 +41,7 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
   - Integration with OpenCost ecosystem
   - Premium feature candidate in Standard Edition
+- [ ] Publish Naftiko Warden plug-in in the official directory
 
 #### Kubernetes integration
 - [ ] ...
