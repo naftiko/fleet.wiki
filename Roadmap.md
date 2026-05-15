@@ -21,7 +21,7 @@
 - [ ] Provide a Naftiko Helm Chart
 
 #### Core developer experience
-- [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
+- [ ] Release Naftiko Shipyard as a documentation center for developers and agents
 
 ## Version 1.0 - Fourth Alpha - Mid-June :deciduous_tree:
 
@@ -33,7 +33,8 @@
 - [ ] Populate Outline view to help with navigation in Naftiko YAML files
 
 #### Core developer experience
-- [ ] Host Naftiko Shipyard’s capability, distributing related agent skills
+- [ ] Provide a Naftiko Shipyard’s playground to test drive tutorial capabilities
+- [ ] Provide a Naftiko Shipyard’s capability, including MCP and Skills
 
 ## Version 1.0 - First Beta - End of June :blossom:
 
@@ -50,8 +51,8 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] Publish Naftiko Warden plug-in in the official directory and CNCF's ArtifactHub
 
 #### Kubernetes integration
+- [ ] Provide private Shipyard playground using a Naftiko account
 - [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
-- [ ] ...
 
 #### Core developer experience
 - [ ] Publish reference bridge capabilities (RSS/Atom XML feeds, XML/SOAP, CSV, etc.)
