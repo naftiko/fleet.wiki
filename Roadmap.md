@@ -18,11 +18,10 @@
 - [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
   - [ ] Ensure proper Open Telemetry is emitted
   - [ ] Compile natively for GraalVM
+- [ ] Provide a Naftiko Helm Chart
 
 #### Core developer experience
-- [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
 - [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
-- [ ] Host Naftiko Shipyard’s capability, distributing related agent skills
 
 ## Version 1.0 - Fourth Alpha - Mid-June :deciduous_tree:
 
@@ -32,6 +31,9 @@
 #### VS Code integration
 - [ ] Embed Polychro and AI linting
 - [ ] Populate Outline view to help with navigation in Naftiko YAML files
+
+#### Core developer experience
+- [ ] Host Naftiko Shipyard’s capability, distributing related agent skills
 
 ## Version 1.0 - First Beta - End of June :blossom:
 
@@ -53,6 +55,7 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] Publish Naftiko Warden plug-in in the official directory
 
 #### Kubernetes integration
+- [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
 - [ ] ...
 
 #### Core developer experience
