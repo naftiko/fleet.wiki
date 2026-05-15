@@ -1,7 +1,7 @@
 ## Version 1.0 - Third Alpha - End of May :deciduous_tree:
 
 #### Ikanos
-- [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
+- [ ] See [dedicated roadmap](https://github.com/naftiko/ikanos/wiki/Roadmap)
 
 #### VS Code integration
 - [ ] Rename to Naftiko Crafter
@@ -26,7 +26,7 @@
 ## Version 1.0 - Fourth Alpha - Mid-June :deciduous_tree:
 
 #### Ikanos
-- [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
+- [ ] See [dedicated roadmap](https://github.com/naftiko/ikanos/wiki/Roadmap)
 
 #### VS Code integration
 - [ ] Embed Polychro and AI linting
@@ -40,19 +40,14 @@
 The goal of this version is to deliver a stable MVP, including a stable Naftiko Specification.
 
 #### Ikanos
-- [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
+- [ ] See [dedicated roadmap](https://github.com/naftiko/ikanos/wiki/Roadmap)
 
 #### VS Code integration
 - [ ] Enhance onboarding with embedded videos
 - [ ] Publish into VS Code Marketplace
 
 #### Backstage integration
-- [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
-  - Premium feature candidate in Standard Edition
-- [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
-  - Integration with OpenCost ecosystem
-  - Premium feature candidate in Standard Edition
-- [ ] Publish Naftiko Warden plug-in in the official directory
+- [ ] Publish Naftiko Warden plug-in in the official directory and CNCF's ArtifactHub
 
 #### Kubernetes integration
 - [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
@@ -60,6 +55,18 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 
 #### Core developer experience
 - [ ] Publish reference bridge capabilities (RSS/Atom XML feeds, XML/SOAP, CSV, etc.)
+
+## Version 1.0 - Second Beta - July :blossom:
+
+The goal of this version is to deliver a stable MVP, including a stable Naftiko Specification.
+
+- [ ] ...
+
+## Version 1.0 - Third Beta - August :blossom:
+
+The goal of this version is to deliver a stable MVP, including a stable Naftiko Specification.
+
+- [ ] ...
 
 ## Version 1.0 - General Availability - September :apple:
 
@@ -84,14 +91,19 @@ The goal of this version is to release our first version ready for production.
 
 The goal of this version is to broaden and deeper the platform surface area based on design partners feedback and community learnings.
 
-#### Naftiko Framework
-- [ ] ...
+#### Ikanos
+- [ ] See [dedicated roadmap](https://github.com/naftiko/ikanos/wiki/Roadmap)
 
 #### VS Code integration
 - [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 - [ ] ...
 
 #### Backstage integration
+- [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
+  - Premium feature candidate in Standard Edition
+- [ ] Enable the [Cost Insights](https://demo.backstage.io/cost-insights?group=group-a) plugin, focused on capabilities registered in the catalog
+  - Integration with OpenCost ecosystem
+  - Premium feature candidate in Standard Edition
 - [ ] ...
 
 #### Kubernetes integration
