@@ -1,11 +1,11 @@
 ## Version 1.0 - Third Alpha - End of May :deciduous_tree:
 
-#### Naftiko Framework
+#### Ikanos
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
 #### VS Code integration
-- [ ] Publish into VS Code Marketplace
-- [ ] Enhance onboarding with better content, embedded videos
+- [ ] Rename to Naftiko Crafter
+- [ ] Enhance onboarding with better content
 
 #### Backstage integration
 - [ ] Register exposed REST, MCP and SKILL endpoints of capabilities with proper lineage and enable ongoing sync
@@ -24,16 +24,25 @@
 - [ ] Deliver an MVP of Naftiko Shipyard to help developers and agents learn and create capabilities
 - [ ] Host Naftiko Shipyard’s capability, distributing related agent skills
 
+## Version 1.0 - Fourth Alpha - Mid-June :deciduous_tree:
+
+#### Ikanos
+- [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
+
+#### VS Code integration
+- [ ] Embed Polychro and AI linting
+- [ ] Populate Outline view to help with navigation in Naftiko YAML files
+
 ## Version 1.0 - First Beta - End of June :blossom:
 
 The goal of this version is to deliver a stable MVP, including a stable Naftiko Specification.
 
-#### Naftiko Framework
+#### Ikanos
 - [ ] See [dedicated roadmap](https://github.com/naftiko/framework/wiki/Roadmap)
 
 #### VS Code integration
-- [ ] Populate Outline view to help with navigation in Naftiko YAML files
-- [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
+- [ ] Enhance onboarding with embedded videos
+- [ ] Publish into VS Code Marketplace
 
 #### Backstage integration
 - [ ] Enable the [Tech Radar](https://demo.backstage.io/tech-radar) plugin, focused on capabilities registered in the catalog
@@ -76,6 +85,7 @@ The goal of this version is to broaden and deeper the platform surface area base
 - [ ] ...
 
 #### VS Code integration
+- [ ] Install an [Agent Plugin](https://code.visualstudio.com/docs/copilot/customization/agent-plugins) along the extension with the Naftiko Skills preset
 - [ ] ...
 
 #### Backstage integration
