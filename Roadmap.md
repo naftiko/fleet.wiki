@@ -7,13 +7,6 @@
 - [ ] Rename to Naftiko Crafter
 - [ ] Enhance onboarding with better content
 
-#### Backstage integration
-- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities with proper lineage and enable ongoing sync
-- [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
-  - Free feature candidate in Community Edition
-- [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
-  - Free feature candidate in Community Edition
-
 #### Kubernetes integration
 - [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
   - [ ] Ensure proper Open Telemetry is emitted
@@ -48,6 +41,11 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] Publish into VS Code Marketplace
 
 #### Backstage integration
+- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities with proper lineage and enable ongoing sync
+- [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
+  - Free feature candidate in Community Edition
+- [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
+  - Free feature candidate in Community Edition
 - [ ] Publish Naftiko Warden plug-in in the official directory and CNCF's ArtifactHub
 
 #### Kubernetes integration
