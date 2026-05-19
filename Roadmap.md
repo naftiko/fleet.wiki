@@ -8,13 +8,15 @@
 - [ ] Enhance onboarding with better content
 
 #### Kubernetes integration
-- [ ] Provide a Naftiko Operator and Capability CRD with help of [Kustomize](https://kustomize.io/)
+- [ ] Rename to Naftiko Skipper
+- [ ] Provide a Naftiko Operator and Capability CRD
   - [ ] Ensure proper Open Telemetry is emitted
   - [ ] Compile natively for GraalVM
 - [ ] Provide a Naftiko Helm Chart
 
 #### Core developer experience
 - [ ] Release Naftiko Shipyard as a documentation center for developers and agents
+- [ ] Hosted playground to try out tutorial examples easily
 
 ## Version 1.0 - Fourth Alpha - Mid-June :deciduous_tree:
 
@@ -26,8 +28,8 @@
 - [ ] Populate Outline view to help with navigation in Naftiko YAML files
 
 #### Core developer experience
-- [ ] Provide a Naftiko Shipyard’s playground to test drive tutorial capabilities
-- [ ] Provide a Naftiko Shipyard’s capability, including MCP and Skills
+- [ ] Enable Playground to edit tutorial YAML
+- [ ] Provide a Shipyard’s capability, including MCP and Skills
 
 ## Version 1.0 - First Beta - End of June :blossom:
 
