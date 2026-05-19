@@ -1,6 +1,6 @@
 # Getting Started
 
-The Naftiko Template for Backstage facilitates the scaffolding on new Naftiko capabilities. You can install it in two ways:
+The Naftiko Warden custom Template for Backstage facilitates the scaffolding on new Ikanos capabilities. You can install it in two ways:
 * For demo purpose with the provided Docker image,
 * For actual usage by integrating it into your existing Backstage portal.
 
@@ -59,19 +59,19 @@ Open your browser at http://localhost:7007
 
 ## B. Installation in your own Backstage portal
 
-This part explains how to integrate the Naftiko Capability template into an existing Backstage application.
+This part explains how to integrate the Naftiko Warden custom template into an existing Backstage application.
 
 ### 1. Prerequisites
 
-The template uses a custom scaffolder action that relies on the **Naftiko CLI**. It must be installed on the machine running your Backstage backend.
+The template uses a custom scaffolder action that relies on the **Ikanos CLI**. It must be installed on the machine running your Backstage backend.
 
 Follow the installation instructions for your platform:
-[Naftiko CLI Installation](https://github.com/naftiko/framework/wiki/Installation#cli-tool)
+[Ikanos CLI Installation](https://github.com/naftiko/ikanos/wiki/Installation#cli-tool)
 
 Verify the installation by running:
 
 ```bash
-naftiko --help
+ikanos --help
 ```
 
 ### 2. Install the custom scaffolder module
@@ -117,7 +117,7 @@ Add the following to your `app-config.yaml` under `catalog.locations`:
 catalog:
   locations:
     - type: url
-      target: https://github.com/naftiko/fleet/blob/main/backstage/templates/capability.yml
+      target: https://github.com/naftiko/fleet/blob/main/warden/templates/capability.yml
       rules:
         - allow: [Template]
 ```
@@ -181,11 +181,11 @@ yarn start
 
 ### 1. Create a new Naftiko Capability
 
-* Once you are on the Backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the Backstage example template for Node.js, and the Naftiko Capability template.
+* Once you are on the Backstage application, go to the "Create" menu (at the bottom of the left-hand menu). You should see two templates: the Backstage example template for Node.js, and the Naftiko Warden template.
 
 <img src="https://naftiko.github.io/docs/images/technology/backstage/catamaran-naftiko-template-step-1.png" width="600">
 
-* Click on 'Choose' button of the Naftiko Capability template. A form will appear and ask you to enter several pieces of information.
+* Click on 'Choose' button of the Naftiko Warden template. A form will appear and ask you to enter several pieces of information.
   * The name of your capability. Choose a business name (for example, register-customer).
   * Do you want to create an empty component or choose which adapter types will be exposed? If you select empty, the developer will have to configure it manually. Otherwise, the various adapters will be pre-populated.
 
