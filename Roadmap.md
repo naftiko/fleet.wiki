@@ -51,10 +51,10 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] Publish Naftiko Warden plug-in in the official directory and CNCF's ArtifactHub
 
 #### Kubernetes integration
-- [ ] Provide private Shipyard playground using a Naftiko account
 - [ ] Use CNOE to facilitate IDP builder and Enterprise-grade CNCF stacks
 
 #### Core developer experience
+- [ ] Provide private Shipyard playground using a Naftiko account
 - [ ] Publish reference bridge capabilities (RSS/Atom XML feeds, XML/SOAP, CSV, etc.)
 
 ## Version 1.0 - Second Beta - July :blossom:
