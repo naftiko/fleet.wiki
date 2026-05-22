@@ -1,7 +1,7 @@
 ## Version 1.0 - Third Alpha - End of May :deciduous_tree:
 
 #### Ikanos
-- [ ] See [dedicated roadmap](https://github.com/naftiko/ikanos/wiki/Roadmap)
+- [x] See [dedicated roadmap](https://github.com/naftiko/ikanos/wiki/Roadmap)
 
 #### VS Code integration
 - [x] Rename to Naftiko Crafter
