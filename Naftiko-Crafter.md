@@ -1,4 +1,4 @@
-# Spec-Driven Integration based on Capabilities
+# VS Code extension for Ikanos Capabilities
 
 Help with editing and linting of Ikanos capabilities to enable AI integration and API reusability based on the first spec-driven integration solution, the open source [Ikanos](https://github.com/naftiko/ikanos).
 
