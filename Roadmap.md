@@ -4,18 +4,18 @@
 - [ ] See [dedicated roadmap](https://github.com/naftiko/ikanos/wiki/Roadmap)
 
 #### VS Code integration
-- [ ] Rename to Naftiko Crafter
+- [x] Rename to Naftiko Crafter
 - [ ] Enhance onboarding with better content
 
 #### Kubernetes integration
-- [ ] Rename to Naftiko Skipper
-- [ ] Provide a Naftiko Operator and Capability CRD
-  - [ ] Ensure proper Open Telemetry is emitted
-  - [ ] Compile natively for GraalVM
-- [ ] Provide a Naftiko Helm Chart
+- [x] Rename to Naftiko Skipper
+- [x] Provide a Naftiko Operator and Capability CRD
+  - [x] Ensure proper Open Telemetry is emitted
+  - [x] Compile natively for GraalVM
+- [x] Provide a Naftiko Helm Chart
 
 #### Core developer experience
-- [ ] Release Naftiko Shipyard as a documentation center for developers and agents
+- [x] Release Naftiko Shipyard as a documentation center for developers and agents
 - [ ] Hosted playground to try out tutorial examples easily
 
 ## Version 1.0 - Fourth Alpha - Mid-June :deciduous_tree:
@@ -26,6 +26,12 @@
 #### VS Code integration
 - [ ] Embed Polychro and AI linting
 - [ ] Populate Outline view to help with navigation in Naftiko YAML files
+
+#### Backstage integration
+- [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
+  - Free feature candidate in Community Edition
+- [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
+  - Free feature candidate in Community Edition
 
 #### Core developer experience
 - [ ] Enable Playground to edit tutorial YAML
@@ -44,10 +50,6 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 
 #### Backstage integration
 - [ ] Register exposed REST, MCP and SKILL endpoints of capabilities with proper lineage and enable ongoing sync
-- [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
-  - Free feature candidate in Community Edition
-- [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
-  - Free feature candidate in Community Edition
 - [ ] Publish Naftiko Warden plug-in in the official directory and CNCF's ArtifactHub
 
 #### Kubernetes integration
