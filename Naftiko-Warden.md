@@ -1,6 +1,8 @@
+Naftiko Warden provide custom templates for Backstage facilitates the scaffolding on new Ikanos capabilities. 
+
 # Getting Started
 
-The Naftiko Warden custom Template for Backstage facilitates the scaffolding on new Ikanos capabilities. You can install it in two ways:
+To get started, you can install it in two ways:
 * For demo purpose with the provided Docker image,
 * For actual usage by integrating it into your existing Backstage portal.
 
