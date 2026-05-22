@@ -16,7 +16,6 @@
 
 #### Core developer experience
 - [x] Release Naftiko Shipyard as a documentation center for developers and agents
-- [ ] Hosted playground to try out tutorial examples easily
 
 ## Version 1.0 - Fourth Alpha - Mid-June :deciduous_tree:
 
@@ -36,7 +35,7 @@
   - Free feature candidate in Community Edition
 
 #### Core developer experience
-- [ ] Enable Playground to edit tutorial YAML
+- [ ] Hosted playground to try out and edit tutorial examples easily
 - [ ] Provide a Shipyard’s capability, including MCP and Skills
 
 ## Version 1.0 - First Beta - End of June :blossom:
