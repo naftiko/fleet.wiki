@@ -25,9 +25,11 @@
 
 #### VS Code integration
 - [ ] Embed Polychro and AI linting
-- [ ] Populate Outline view to help with navigation in Naftiko YAML files
+- [ ] Populate Outline view to help with navigation in Ikanos YAML files
 
 #### Backstage integration
+- [ ] Scaffold Kubernetes's CRD file pointing at the Ikanos YAML file
+- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities with proper lineage and enable ongoing sync
 - [ ] Enable the [TechDocs](https://backstage.io/blog/2020/09/08/announcing-tech-docs/) for each capability created via the template
   - Free feature candidate in Community Edition
 - [ ] Enable the [Kubernetes](https://backstage.io/docs/features/kubernetes/) plugin, including developer-centric monitoring
@@ -49,7 +51,6 @@ The goal of this version is to deliver a stable MVP, including a stable Naftiko 
 - [ ] Publish into VS Code Marketplace
 
 #### Backstage integration
-- [ ] Register exposed REST, MCP and SKILL endpoints of capabilities with proper lineage and enable ongoing sync
 - [ ] Publish Naftiko Warden plug-in in the official directory and CNCF's ArtifactHub
 
 #### Kubernetes integration
